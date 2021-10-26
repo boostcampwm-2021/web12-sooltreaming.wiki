@@ -2,7 +2,7 @@
 
 ### 📚 개발 문서
 
-
+* [Backlog](https://docs.google.com/spreadsheets/d/187m_SCZjYQgVE-gV7ivEf6IChkJHlWkGVoMuhjdLxpw/edit?usp=sharing)
 
 ### 🔗 규칙
 
