@@ -12,7 +12,7 @@
 * [Ground Rule](https://colossal-playroom-b51.notion.site/v1-0-0-ebba1117a39945748a4084beb3ed2981)
 
 ### 🤲 데일리 스크럼
-
+<ul>
 <details>
 <summary>Week 1</summary>
 <ul markdown="1">
@@ -51,3 +51,4 @@
 <ul markdown="6">
 </ul>
 </details>
+</ul>
