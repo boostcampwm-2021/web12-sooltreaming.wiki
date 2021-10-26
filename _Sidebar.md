@@ -13,5 +13,41 @@
 
 ### 🤲 데일리 스크럼
 
-* [10월 25일 스크럼](https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day1-%ED%9A%8C%EC%9D%98)
-* [10월 26일 스크럼](https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+<details>
+<summary>Week 1</summary>
+<ul markdown="1">
+<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day1-%ED%9A%8C%EC%9D%98">10월 25일 스크럼</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC">10월 26일 스크럼</a></li>
+</ul>
+</details>
+
+<details>
+<summary>Week 2</summary>
+<ul markdown="2">
+
+</ul>
+</details>
+
+<details>
+<summary>Week 3</summary>
+<ul markdown="3">
+</ul>
+</details>
+
+<details>
+<summary>Week 4</summary>
+<ul markdown="4">
+</ul>
+</details>
+
+<details>
+<summary>Week 5</summary>
+<ul markdown="5">
+</ul>
+</details>
+
+<details>
+<summary>Week 6</summary>
+<ul markdown="6">
+</ul>
+</details>
