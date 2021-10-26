@@ -3,6 +3,7 @@
 ### 📚 개발 문서
 
 * [Backlog](https://docs.google.com/spreadsheets/d/187m_SCZjYQgVE-gV7ivEf6IChkJHlWkGVoMuhjdLxpw/edit?usp=sharing)
+* [Ideas](https://colossal-playroom-b51.notion.site/4c5d5214de164a478f6958ad82f15a96)
 
 ### 🔗 규칙
 
