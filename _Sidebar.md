@@ -14,3 +14,4 @@
 ### 🤲 데일리 스크럼
 
 * [10월 25일 스크럼](https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/2021-10-25-%EC%9B%94)
+* [10월 26일 스크럼](https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC)
