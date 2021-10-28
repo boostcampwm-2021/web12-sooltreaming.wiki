@@ -2,6 +2,7 @@
 
 ### 📚 개발 문서
 
+* [Proposal](https://docs.google.com/presentation/d/1ns2-S8hyB9xsBbI1d9ddKwVzHLui8a7dftpOuQEBW5w/edit#slide=id.gfb8036239c_1_124)
 * [API Specification](https://colossal-playroom-b51.notion.site/API-v1-0-0-de75cfe3dc544122a6a8f87cb838b94f)
 * [ERD](https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/ERD)
 * [Wire Frame](https://www.figma.com/file/A8f3IsRebQP2AAgRWnJ0cb/sooltreaming?node-id=0%3A1)
