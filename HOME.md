@@ -17,28 +17,28 @@
         <a href="https://github.com/yeon52">
           <img src="https://avatars.githubusercontent.com/yeon52" width=100/>
           <br>
-          <center>J081\_박가연</center>
+          <center>J081_박가연</center>
         </a>
       </td>
       <td>
         <a href="https://github.com/alittlekitten">
           <img src="https://avatars.githubusercontent.com/alittlekitten" width=100/>
           <br>
-          <center>J125\_오석호</center>
+          <center>J125_오석호</center>
         </a>
       </td>
       <td>
         <a href="https://github.com/jyo-jyo">
           <img src="https://avatars.githubusercontent.com/jyo-jyo" width=100/>
           <br>
-          <center>J200\_조현정</center>
+          <center>J200_조현정</center>
         </a>
       </td>
       <td>
         <a href="https://github.com/pyo-sh">
           <img src="https://avatars.githubusercontent.com/pyo-sh" width=100/>
           <br>
-          <center>J212\_표석훈</center>
+          <center>J212_표석훈</center>
         </a>
       </td>
     </tr>
