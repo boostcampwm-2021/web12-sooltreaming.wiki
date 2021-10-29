@@ -26,7 +26,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC">10월 26일 스크럼</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day3-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%ED%9A%8C%EC%9D%98">10월 27일 스크럼 및 회의</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day4-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%ED%9A%8C%EC%9D%98">10월 28일 스크럼 및 회의</a></li>
-<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day4-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%ED%9A%8C%EC%9D%98">10월 29일 스크럼 및 주간 회고</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week1-:-Day5-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%ED%9A%8C%EC%9D%98">10월 29일 스크럼 및 주간 회고</a></li>
 </ul>
 </details>
 
