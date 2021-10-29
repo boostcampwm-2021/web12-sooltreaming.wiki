@@ -34,7 +34,7 @@
     - [x]  발표 대본 짜기
 - [x]  발표 순서 지정
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/32fa4335-5d66-43ee-b946-3f0868b91363/Untitled.png)
+    ![image](https://user-images.githubusercontent.com/55688122/139419232-a9470c7d-fbac-4f95-8f8c-405c45adcab2.png)
     
 - [x]  기획 공유 (발표)
 - [x]  마스터클래스 & 리뷰
