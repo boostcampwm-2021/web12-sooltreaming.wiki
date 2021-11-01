@@ -66,7 +66,7 @@
 
 <ul>
 <details>
-<summary>Week 2</summary>
+<summary>Conferences</summary>
 <ul markdown="7">
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-1">스프린트 회의 1</a></li>
 </ul>
