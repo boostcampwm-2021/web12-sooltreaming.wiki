@@ -62,4 +62,13 @@
 </details>
 </ul>
 
+### 🐾 스프린트 회의
+
+<details>
+<summary>Week 2</summary>
+<ul markdown="7">
+</ul>
+</details>
+</ul>
+
 ### ✒ 피어 세션
