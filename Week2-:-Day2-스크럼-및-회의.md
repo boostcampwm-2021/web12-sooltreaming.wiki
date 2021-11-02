@@ -48,8 +48,7 @@
 - 에러 처리 EPIC 구현
     - [x]  TASK [1-1] 토스트 메시지 출력
 - [x]  `Task` 업무 분담 하기
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/636b1635-e5ac-4367-ac53-3c60fd051914/Untitled.png)
+    ![image](https://user-images.githubusercontent.com/55688122/139831719-6a71f27a-a1f1-4956-b778-e11d02ba961d.png)
     
 - [x]  이주의 사원 선정 (**- 누가 갈라치기 시도했냐?**)
     - J081_박가연 : ❤
