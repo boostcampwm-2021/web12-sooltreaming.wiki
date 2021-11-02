@@ -1,5 +1,7 @@
 ## [:house: 메인](https://github.com/boostcampwm-2021/web12-sooltreaming/wiki)
 
+### [🍩 배포사이트](http://115.85.181.24/)
+
 ### 📚 개발 문서
 
 * [Proposal](https://docs.google.com/presentation/d/1ns2-S8hyB9xsBbI1d9ddKwVzHLui8a7dftpOuQEBW5w/edit#slide=id.gfb8036239c_1_124)
