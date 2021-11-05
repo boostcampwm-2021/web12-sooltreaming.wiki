@@ -80,3 +80,12 @@
 </ul>
 
 ### ✒ 피어 세션
+
+<ul>
+<details>
+<summary>Week2</summary>
+<ul markdown="8">
+<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming.wiki.git">peer session 1</a></li>
+</ul>
+</details>
+</ul>
