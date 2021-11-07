@@ -1,25 +1,13 @@
-<style
-  type="text/css">
-  .introduce { flex: 1; display: flex; align-items: center; }
-  .introduceWrapper { width: 100%; display: block; }
-  .introduceTop { flex:1; display: flex; align-items: flex-start; justify-content: space-between; }
-  .teamName { font-size: 14px; font-weight: 400; color: #57606a; }
-  .projectName { font-size: 24px; font-weight: 400; color: #24292f; margin-bottom: 12px; }
-  .introduceInfos > img { margin-right: 10px; }
-  .tableTitle { white-space: nowrap; }
-</style>
-
-<div class="introduce">
-  <img src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width=120/>
-  <div class="introduceWrapper">
-    <div class="introduceTop">
-      <div class="teamName">주당즈</div>
-      <a href="https://github.com/boostcampwm-2021/web12-sooltreaming">
-        <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2021%2Fweb12-sooltreaming&count_bg=%233D61C8&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/>
-      </a>
-    </div>
-    <div class="projectName"> 🍻 Sooltreaming</div>
-    <div class="introduceInfos">
+<div>
+  <img align="left" src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width="120"/>
+  <div align="right">
+    <a align="right" href="https://github.com/boostcampwm-2021/web12-sooltreaming">
+      <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2021%2Fweb12-sooltreaming&count_bg=%233D61C8&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/>
+    </a>
+    <h1 align="left">
+      <font align="left" size="6" color="#006937"> 🍻 Sooltreaming</font>
+    </h1>
+    <div align="left">
       <img src="https://img.shields.io/github/issues-raw/boostcampwm-2021/web12-sooltreaming?color=176842">
       <img src="https://img.shields.io/github/issues-closed-raw/boostcampwm-2021/web12-sooltreaming?color=red">
       <img src="https://img.shields.io/github/issues-pr-raw/boostcampwm-2021/web12-sooltreaming?color=176842">
@@ -28,11 +16,57 @@
   </div>
 </div>
 
----
+<hr/>
 
 <table>
   <tr>
-    <td class="tableTitle">기술 스택</td>
+    <td>
+      <a href="https://github.com/yeon52">
+        <img src="https://avatars.githubusercontent.com/yeon52" width="100"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/alittlekitten">
+        <img src="https://avatars.githubusercontent.com/alittlekitten" width="100"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/jyo-jyo">
+        <img src="https://avatars.githubusercontent.com/jyo-jyo" width="100"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/pyo-sh">
+        <img src="https://avatars.githubusercontent.com/pyo-sh" width="100"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/yeon52">
+        J081_박가연
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/yeon52">
+        J125_오석호
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/yeon52">
+        J200_조현정
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/yeon52">
+        J212_표석훈
+      </a>
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td><span>기술 스택</span></td>
     <td>
       <div>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white"/>
@@ -50,60 +84,7 @@
     </td>
   </tr>
   <tr>
-    <td class="tableTitle">
-      주당즈 멤버
-    </td>
-    <td>
-      <table>
-        <tr>
-          <td>
-            <a href="https://github.com/yeon52">
-              <img src="https://avatars.githubusercontent.com/yeon52" width=100/>
-            </a>
-          </td>
-          <td>
-            <a href="https://github.com/alittlekitten">
-              <img src="https://avatars.githubusercontent.com/alittlekitten" width=100/>
-            </a>
-          </td>
-          <td>
-            <a href="https://github.com/jyo-jyo">
-              <img src="https://avatars.githubusercontent.com/jyo-jyo" width=100/>
-            </a>
-          </td>
-          <td>
-            <a href="https://github.com/pyo-sh">
-              <img src="https://avatars.githubusercontent.com/pyo-sh" width=100/>
-            </a>
-          </td>
-        </tr>
-        <tr>
-          <td align="center">
-            <a href="https://github.com/yeon52">
-              J081_박가연
-            </a>
-          </td>
-          <td align="center">
-            <a href="https://github.com/yeon52">
-              J125_오석호
-            </a>
-          </td>
-          <td align="center">
-            <a href="https://github.com/yeon52">
-              J200_조현정
-            </a>
-          </td>
-          <td align="center">
-            <a href="https://github.com/yeon52">
-              J212_표석훈
-            </a>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-  <tr>
-    <td class="tableTitle">배포 페이지</td>
+    <td>배포 페이지</td>
     <td>
       <a href="http://115.85.181.24/">
         👉 배포 페이지 바로가기
@@ -111,7 +92,7 @@
     </td>
   </tr>
   <tr>
-    <td class="tableTitle">노션</td>
+    <td>노션</td>
     <td>
       <a href="https://colossal-playroom-b51.notion.site/Sooltreaming-beefac80018d40bb988832b34d1421c4">
         👉 Notion Project 바로가기
@@ -119,6 +100,8 @@
     </td>
   </tr>
 <table>
+
+<br/>
 
 ## 🍓 기획 의도
 
