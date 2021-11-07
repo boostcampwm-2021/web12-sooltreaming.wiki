@@ -1,4 +1,4 @@
-<style type='text/css'>
+(setq markdown-xhtml-header-content "<style type='text/css'>
   .introduce { flex: 1; display: flex; align-items: center; }
   .introduceWrapper { width: 100%; display: block; }
   .introduceTop { flex:1; display: flex; align-items: flex-start; justify-content: space-between; }
@@ -6,7 +6,7 @@
   .projectName { font-size: 24px; font-weight: 400; color: #24292f; margin-bottom: 12px; }
   .introduceInfos > img { margin-right: 10px; }
   .tableTitle { white-space: nowrap; }
-</style>
+</style>")
 
 <div class="introduce">
   <img src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width=120/>
