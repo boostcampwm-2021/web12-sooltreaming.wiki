@@ -6,7 +6,7 @@
   [class*="projectName"] { font-size: 24px; font-weight: 400; color: #24292f; margin-bottom: 12px; }
   [class*="introduceInfos"] > img { margin-right: 10px; }
   [class*="tableTitle"] { white-space: nowrap; }
-</style>")
+</style>
 
 <div class="introduce">
   <img src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width=120/>
