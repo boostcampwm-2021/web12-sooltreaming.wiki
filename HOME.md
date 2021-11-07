@@ -1,5 +1,5 @@
 <div>
-  <img align="left" src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width="120"/>
+  <img align="left" src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width="180"/>
   <div align="right">
     <a align="right" href="https://github.com/boostcampwm-2021/web12-sooltreaming">
       <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2021%2Fweb12-sooltreaming&count_bg=%233D61C8&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/>
