@@ -1,11 +1,11 @@
-(setq markdown-xhtml-header-content "<style type='text/css'>
-  .introduce { flex: 1; display: flex; align-items: center; }
-  .introduceWrapper { width: 100%; display: block; }
-  .introduceTop { flex:1; display: flex; align-items: flex-start; justify-content: space-between; }
-  .teamName { font-size: 14px; font-weight: 400; color: #57606a; }
-  .projectName { font-size: 24px; font-weight: 400; color: #24292f; margin-bottom: 12px; }
-  .introduceInfos > img { margin-right: 10px; }
-  .tableTitle { white-space: nowrap; }
+<style type='text/css'>
+  [class*="introduce"] { flex: 1; display: flex; align-items: center; }
+  [class*="introduceWrapper"] { width: 100%; display: block; }
+  [class*="introduceTop"] { flex:1; display: flex; align-items: flex-start; justify-content: space-between; }
+  [class*="teamName"] { font-size: 14px; font-weight: 400; color: #57606a; }
+  [class*="projectName"] { font-size: 24px; font-weight: 400; color: #24292f; margin-bottom: 12px; }
+  [class*="introduceInfos"] > img { margin-right: 10px; }
+  [class*="tableTitle"] { white-space: nowrap; }
 </style>")
 
 <div class="introduce">
