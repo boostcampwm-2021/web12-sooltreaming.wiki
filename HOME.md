@@ -1,4 +1,4 @@
-
+<div>
 <style type='text/css'>
   [class*="introduce"] { flex: 1; display: flex; align-items: center; }
   [class*="introduceWrapper"] { width: 100%; display: block; }
@@ -8,6 +8,7 @@
   [class*="introduceInfos"] > img { margin-right: 10px; }
   [class*="tableTitle"] { white-space: nowrap; }
 </style>
+</div>
 
 <div class="introduce">
   <img src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width=120/>
