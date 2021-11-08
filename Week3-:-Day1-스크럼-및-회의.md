@@ -30,7 +30,7 @@
     - [x]  이슈 등록하기
     - [x]  스프린트 회의록 작성하기
 - [x]  AWS Activate 및 SFU 고려해보기 - 시간나면 진행하기
-- [x]  3주차 패션쇼
+- [x]  3주차 패션쇼 (개노답 5형제)
     
     ![image](https://user-images.githubusercontent.com/55688122/140722708-ef40f8f8-5d33-4af4-ae1b-65de3aa7e247.png)
     
