@@ -1,5 +1,5 @@
 <div>
-  <img align="left" src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width="180"/>
+  <img align="left" src="https://user-images.githubusercontent.com/55688122/140643992-8ecd6dc4-0939-4775-9ed0-1874d1459986.png" width="160"/>
   <div align="right">
     <a align="right" href="https://github.com/boostcampwm-2021/web12-sooltreaming">
       <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2021%2Fweb12-sooltreaming&count_bg=%233D61C8&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/>
@@ -16,7 +16,30 @@
   </div>
 </div>
 
-<hr/>
+<br/>
+
+<div align="center">코시국에 즐거운 술자리 문화 형성을 위해서 화상채팅과 온라인 술게임을 제공하는 애플리케이션</div>
+
+<br/>
+
+**코시국**에 어떻ㄱㅔ **술**을 드시고 계십ㄴ까 ❓
+
+**MT, OT** 그리ㅂ지 않으. 십니까 ❓
+
+술 게임, 술자ㄹㅣ를 호시타ㅁ탐 기회를 노려온 당신의 **DRAEM**....
+
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/14370441/138673328-6b8c55cb-14d3-48f8-956c-c78ee9ad1499.png"/>
+<h3>will be coe...m(?) TRUE......</h3>
+</div>
+
+
+저희 주.당.즈 가.
+
+당신의 꾸믈. 이루어 드리겟. 습ㄴ;다.
+
+<br/>
 
 <table>
   <tr>
@@ -102,27 +125,6 @@
 <table>
 
 <br/>
-
-## 🍓 기획 의도
-
-**코시국**에 어떻ㄱㅔ **술**을 드시고 계십ㄴ까 ❓
-
-**MT, OT** 그리ㅂ지 않으. 십니까 ❓
-
-술 게임, 술자ㄹㅣ를 호시타ㅁ탐 기회를 노려온 당신의 **DRAEM**....
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/14370441/138673328-6b8c55cb-14d3-48f8-956c-c78ee9ad1499.png"/>
-<h3>will be coe...m(?) TRUE......</h3>
-</div>
-
-저희 주.당.즈 가.
-
-당신의 꾸믈. 이루어 드리겟. 습ㄴ;다.
-
-## 🌱 프로젝트 소개
-
-- 코시국에 즐거운 술자리 문화 형성을 위해서 화상채팅과 온라인 술게임을 제공하는 애플리케이션입니다!
 
 ## 👀 프로젝트 주요 기능 <추후 수정 예정>
 
