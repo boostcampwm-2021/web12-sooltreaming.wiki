@@ -86,7 +86,7 @@
   <tr>
     <td>배포 페이지</td>
     <td>
-      <a href="http://115.85.181.24/">
+      <a href="https://sooltreaming.kro.kr/">
         👉 배포 페이지 바로가기
       </a>
     </td>
