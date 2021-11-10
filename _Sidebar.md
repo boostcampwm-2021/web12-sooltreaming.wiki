@@ -1,6 +1,6 @@
 ## [:house: 메인](https://github.com/boostcampwm-2021/web12-sooltreaming/wiki)
 
-### [🍩 배포사이트](http://115.85.181.24/)
+### [🍩 배포사이트](http://sooltreaming.kro.kr/)
 
 ### 📚 개발 문서
 
