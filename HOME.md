@@ -130,26 +130,15 @@
 
 <br/>
 
-## 👀 프로젝트 주요 기능 <추후 수정 예정>
+## 👀 프로젝트 주요 기능
 
-- 화상 채팅
-- ? 찍기
-- 라이어 게임
-- 랜덤뽑기
-- 건배 기능
-- 특정인 클로즈업
-- 투표 기능
-- 업다운
+<img src="https://user-images.githubusercontent.com/55688122/141358150-4e49f4bf-fa12-447f-a75a-e0ad526fb65f.png"/>
 
-## 📕 Ground Rule
-
-> [Ground Rule](https://colossal-playroom-b51.notion.site/v1-0-0-ebba1117a39945748a4084beb3ed2981)
-
-## 🎨 WireFrame
-
-> [WireFrame](https://www.figma.com/file/A8f3IsRebQP2AAgRWnJ0cb/sooltreaming?node-id=0%3A1)
+## 🎨 [WireFrame](https://www.figma.com/file/A8f3IsRebQP2AAgRWnJ0cb/sooltreaming?node-id=0%3A1)
 
 ![image](https://user-images.githubusercontent.com/55688122/139286653-6498c96e-7a74-4ad5-94c8-bdfcf06f73e7.png)
+
+## 📕 [Ground Rule](https://colossal-playroom-b51.notion.site/7f0b1f767ec845d5abfc20301c7fd76d)
 
 ## 🎥 시연영상
 
