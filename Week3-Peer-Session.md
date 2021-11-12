@@ -5,7 +5,7 @@
 | J017   | J024   | J081  | J125 | J167   | J200   | J202   | J212 |
 | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
 | <img src="https://github.com/vgihan.png" width="80"> | <img src="https://github.com/guiyomj.png" width="80">|<img src="https://github.com/yeon52.png" width="80"> | <img src="https://github.com/alittlekitten.png" width="80">|<img src="https://github.com/leetaewook.png" width="80"> | <img src="https://github.com/jyo-jyo.png" width="80"> |<img src="https://github.com/Coreight98.png" width="80"> | <img src="https://github.com/pyo-sh.png" width="80"> | 
-| [김기한]((https://github.com/vgihan)) | [김미정](https://github.com/guiyomj) | [박가연](https://github.com/yeon52) | [오석호](https://github.com/alittlekitten) | [이태욱](https://github.com/leetaewook) | [조현정](https://github.com/jyo-jyo) | [차재명](https://github.com/Coreight98) | [표석훈](https://github.com/pyo-sh) |
+| [김기한](https://github.com/vgihan) | [김미정](https://github.com/guiyomj) | [박가연](https://github.com/yeon52) | [오석호](https://github.com/alittlekitten) | [이태욱](https://github.com/leetaewook) | [조현정](https://github.com/jyo-jyo) | [차재명](https://github.com/Coreight98) | [표석훈](https://github.com/pyo-sh) |
 
 
 ### 프로젝트 공유 및 소개
