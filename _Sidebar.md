@@ -51,6 +51,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week3-:-Day3-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%ED%9A%8C%EC%9D%98">11월 10일 스크럼 및 회의</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week3:-Day4-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%ED%9A%8C%EC%9D%98
 ">11월 11일 스크럼 및 회의</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week3:-Day5-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0">11월 12일 스크럼 및 주간 회고</a></li>
 </ul>
 </details>
 
