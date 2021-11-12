@@ -90,10 +90,10 @@
 
 <ul>
 <details>
-<summary>Week2</summary>
+<summary>Report</summary>
 <ul markdown="8">
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week2-Peer-Session">peer session 1</a></li>
-<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week3-Peer-Session">peer session 1</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week3-Peer-Session">peer session 2</a></li>
 </ul>
 </details>
 </ul>
