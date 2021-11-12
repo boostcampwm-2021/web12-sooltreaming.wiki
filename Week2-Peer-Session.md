@@ -5,7 +5,7 @@
 | J081   | J085   | J115  | J125 | J140   | J200   | J212   | J217 |
 | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
 | <img src="https://github.com/yeon52.png" width="80"> | <img src="https://github.com/idiot-kitto.png" width="80">|<img src="https://github.com/shinn338.png" width="80"> | <img src="https://github.com/alittlekitten.png" width="80">|<img src="https://github.com/linear14.png" width="80"> | <img src="https://github.com/jyo-jyo.png" width="80"> |<img src="https://github.com/pyo-sh.png" width="80"> | <img src="https://github.com/Hyun-sangyeop.png" width="80"> | 
-| [박가연]((https://github.com/yeon52)) | [박기태](https://github.com/idiot-kitto) | [신태수](https://github.com/shinn338) | [오석호](https://github.com/alittlekitten) | [이동현](https://github.com/linear14) | [조현정](https://github.com/jyo-jyo) | [표석훈](https://github.com/pyo-sh) | [현상엽](https://github.com/Hyun-sangyeop) |
+| [박가연](https://github.com/yeon52) | [박기태](https://github.com/idiot-kitto) | [신태수](https://github.com/shinn338) | [오석호](https://github.com/alittlekitten) | [이동현](https://github.com/linear14) | [조현정](https://github.com/jyo-jyo) | [표석훈](https://github.com/pyo-sh) | [현상엽](https://github.com/Hyun-sangyeop) |
 
 ## 그룹 프로젝트 경험 공유
 
