@@ -58,7 +58,7 @@
     - [ ]  `석훈`
         - [x]  단두대 진행에 대한 `FSM` 그리기
             
-            ![image](https://user-images.githubusercontent.com/52206971/142001410-f89f94bc-05d2-4731-a422-b309dc7c9f58.png)
+            ![단두대 FSM](https://user-images.githubusercontent.com/55688122/142001538-40f4349a-3344-40d9-aa2b-d2639f527ff9.PNG)
 
             
         - [x]  **TASK** [1-3] 친구추가를 위한 +버튼 옆에 투표 개최 버튼이 존재한다.
