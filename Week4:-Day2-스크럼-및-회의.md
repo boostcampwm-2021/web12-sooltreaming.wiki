@@ -58,7 +58,8 @@
     - [ ]  `석훈`
         - [x]  단두대 진행에 대한 `FSM` 그리기
             
-            ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0df340d3-0a18-45ea-9994-73c682feb22b/Untitled.png)
+            ![image](https://user-images.githubusercontent.com/52206971/142001410-f89f94bc-05d2-4731-a422-b309dc7c9f58.png)
+
             
         - [x]  **TASK** [1-3] 친구추가를 위한 +버튼 옆에 투표 개최 버튼이 존재한다.
         - [ ]  **TASK** [1-2] 특정 닉네임을 고르면 그 플레이어에 대한 OX 투표가 개설된다.
