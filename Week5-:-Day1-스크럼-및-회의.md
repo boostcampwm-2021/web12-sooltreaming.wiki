@@ -1,4 +1,4 @@
-## 2021-11-23 월
+## 2021-11-22 월
 
 ### 참석 여부
 |O|O|O|O|
@@ -30,25 +30,9 @@
 - [x]  석호 드레스코드 정하기
     - 크리스마스 느낌
         
-        [https://www2.hm.com/ko_kr/productpage.0881345007.html](https://www2.hm.com/ko_kr/productpage.0881345007.html)
-        
-        [https://www2.hm.com/ko_kr/productpage.0998092003.html](https://www2.hm.com/ko_kr/productpage.0998092003.html)
-        
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/448373da-b2cc-4082-9efd-e348f2eaf0b9/Untitled.png)
-        
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9ad7fe62-46c0-437a-8be8-7211f31e9e1b/Untitled.png)
-        
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed1f4577-c7be-4bb2-97ae-84532fb3f302/Untitled.png)
-        
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16cd23f1-8beb-4205-b9e7-8b4c748904ff/Untitled.png)
-        
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/02a85d15-dae4-4f5e-912e-e987d7880b91/Untitled.png)
-        
 - [x]  일주일 스프린트 정하기
     - 시간 정하기
         - 임무 부여 (**석훈 = 리팩토링 기계**)
-        
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e9c29f47-2710-4c6e-8231-3e02ba91ce6f/Untitled.png)
         
     - **[QA 모집합니다](https://www.notion.so/QA-e3b6b45190cf4091b12f81196635c641)** 참고하기
 - [x]  테크톡
