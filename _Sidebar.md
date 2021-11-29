@@ -96,7 +96,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-2">스프린트 회의 2</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-3">스프린트 회의 3</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-4">스프린트 회의 4</a></li>
-<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-5">프로젝트 마무리 회의 5</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-5">프로젝트 마지막 주 계획 5</a></li>
 </ul>
 </details>
 </ul>
