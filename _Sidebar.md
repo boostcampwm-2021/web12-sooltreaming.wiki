@@ -81,6 +81,7 @@
 <details>
 <summary>Week 6</summary>
 <ul markdown="6">
+<li><a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Week6-:-Day1-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%ED%9A%8C%EC%9D%98">11월 29일 스크럼 및 회의</a></li>
 </ul>
 </details>
 </ul>
