@@ -130,18 +130,18 @@
 
 ## 👀 프로젝트 주요 기능
 
-|                                                             화면                                                             |    기능     |
-| :--------------------------------------------------------------------------------------------------------------------------: | :---------: |
+|                                                             화면                                                             |       기능       |
+| :--------------------------------------------------------------------------------------------------------------------------: | :--------------: |
 | <img src="https://user-images.githubusercontent.com/55688122/144751721-150a8bb1-9e57-4031-9376-e0b09ac40336.gif" width=150/> |  화상 채팅 기능  |
-| <img src="https://user-images.githubusercontent.com/55688122/144751212-59478500-79c4-446b-be8d-3ead911b9b71.gif" width=150/> |  간단한 게임 기능  |
-| <img src="https://user-images.githubusercontent.com/55688122/144752035-c17b5a7e-34a7-40cc-9843-d95faec5b032.gif" width=150/> |  클로즈업 기능  |
-| <img src="https://user-images.githubusercontent.com/55688122/144752152-cb8addfd-0160-430e-98d7-25fc4db156d1.gif" width=150/> |  채팅 기능  |
-| <img src="https://user-images.githubusercontent.com/55688122/144750649-5d4da618-b8a4-4ea8-a6d9-2b8f12c7b99e.gif" width=150/> |  투표 기능  |
-| <img src="https://user-images.githubusercontent.com/55688122/144749930-3eee0069-89a3-443b-ba22-7290abd7c28f.gif" width=150/> | 물음표 기능 |
-| <img src="https://user-images.githubusercontent.com/55688122/144750398-64cb2765-3da2-479b-b217-524a10028129.gif" width=150/> |  건배 기능  |
-| <img src="https://user-images.githubusercontent.com/55688122/144748720-fc46d921-ff72-4c80-9ec2-b489deaa48bf.PNG" width=150/> |  통계 기능  |
-| <img src="https://user-images.githubusercontent.com/55688122/144748681-67c6f03b-c015-40e2-aa6c-266044412b93.gif" width=150/> |  랭킹 기능  |
-| <img src="https://user-images.githubusercontent.com/55688122/144748021-4f71bbba-87d5-452e-bd6f-1bc7c130bf6c.gif" width=150/> |  친구 기능  |
+| <img src="https://user-images.githubusercontent.com/55688122/144751212-59478500-79c4-446b-be8d-3ead911b9b71.gif" width=150/> | 간단한 게임 기능 |
+| <img src="https://user-images.githubusercontent.com/55688122/144752035-c17b5a7e-34a7-40cc-9843-d95faec5b032.gif" width=150/> |  클로즈업 기능   |
+| <img src="https://user-images.githubusercontent.com/55688122/144752152-cb8addfd-0160-430e-98d7-25fc4db156d1.gif" width=150/> |    채팅 기능     |
+| <img src="https://user-images.githubusercontent.com/55688122/144750649-5d4da618-b8a4-4ea8-a6d9-2b8f12c7b99e.gif" width=150/> |    투표 기능     |
+| <img src="https://user-images.githubusercontent.com/55688122/144749930-3eee0069-89a3-443b-ba22-7290abd7c28f.gif" width=150/> |   물음표 기능    |
+| <img src="https://user-images.githubusercontent.com/55688122/144750398-64cb2765-3da2-479b-b217-524a10028129.gif" width=150/> |    건배 기능     |
+| <img src="https://user-images.githubusercontent.com/55688122/144748720-fc46d921-ff72-4c80-9ec2-b489deaa48bf.PNG" width=150/> |    통계 기능     |
+| <img src="https://user-images.githubusercontent.com/55688122/144748681-67c6f03b-c015-40e2-aa6c-266044412b93.gif" width=150/> |    랭킹 기능     |
+| <img src="https://user-images.githubusercontent.com/55688122/144748021-4f71bbba-87d5-452e-bd6f-1bc7c130bf6c.gif" width=150/> |    친구 기능     |
 
 ## 🎨 [WireFrame](https://www.figma.com/file/A8f3IsRebQP2AAgRWnJ0cb/sooltreaming?node-id=0%3A1)
 
@@ -151,7 +151,6 @@
 
 ## 🎥 시연영상
 
-<iframe width="640" height="360" src="https://youtu.be/VhBo6ukazes" frameborder="0" gesture="media" allowfullscreen=""></iframe>
-
+[![Sooltreaming Demo Video](https://img.youtube.com/vi/VhBo6ukazes/0.jpg)](https://youtu.be/VhBo6ukazes)
 
 > 나중에
