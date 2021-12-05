@@ -180,8 +180,12 @@
         <img src="https://user-images.githubusercontent.com/55688122/144751721-150a8bb1-9e57-4031-9376-e0b09ac40336.gif" width=200/>
       </td>
       <td>
-        <li>화상 채팅 기능</li>
-        <div>어디서든 모두와 함께 할 수 있는 실시간 화상 채팅 기능</div>
+        <b>화상 채팅 기능</b>
+        <div> 어디서든 모두와 함께 할 수 있는 실시간 화상 채팅 기능</div>
+        <br/>
+        <li>방에 접속하기 전에 사용할 카메라, 마이크, 스피커를 선택할 수 있고, 장치의 on/off 여부도 선택할 수 있습니다.</li>
+        <li>방에 접속하게 되면 접속한 사람들의 영상, 혹은 프로필을 바로 확인할 수 있습니다.</li>
+        <li>하단의 컨트롤바를 통해 다양한 메뉴를 사용할 수 있습니다.</li>
       </td>
     </tr>
     <tr>
@@ -189,8 +193,11 @@
         <img src="https://user-images.githubusercontent.com/55688122/144751212-59478500-79c4-446b-be8d-3ead911b9b71.gif" width=200/>
       </td>
       <td>
-        <li>간단한 게임 기능</li>
+        <b>간단한 게임 기능</b>
         <div>누구나 가볍게 즐길 수 있는 게임 기능</div>
+        <br/>
+        <li>- 게임 설명서와 함께 간단한 게임을 제공 받을 수 있습니다.</li>
+        <li>- 업다운 게임, 라이어 게임, 랜덤픽 게임 등이 있습니다.</li>
       </td>
     </tr>
      <tr>
@@ -198,8 +205,12 @@
         <img src="https://user-images.githubusercontent.com/55688122/144752152-cb8addfd-0160-430e-98d7-25fc4db156d1.gif" width=200/>
       </td>
       <td>
-        <li>채팅 기능</li>
+        <b>채팅 기능</b>
         <div>여러 기능을 유연하게 사용하기 위해 텍스트 채팅 제공</div>
+        <br/>
+        <li>- 같은 방에 접속한 유저간 채팅이 가능합니다.</li>
+        <li>- 각 채팅을 전송한 유저의 닉네임, 프로필 사진, 시간 정보 제공합니다.</li>
+        <li>- 채팅 **알림 시스템**을 제공합니다.</li>
       </td>
     </tr>
     <tr>
@@ -207,8 +218,12 @@
         <img src="https://user-images.githubusercontent.com/55688122/144752035-c17b5a7e-34a7-40cc-9843-d95faec5b032.gif" width=200/>
       </td>
       <td>
-        <li>클로즈업 기능</li>
+        <b>클로즈업 기능</b>
         <div>오늘 밤 주인공이 될 수 있다! 클로즈업 기능</div>
+        <br/>
+        <li>컨트롤 바의 돋보기를 클릭하면 자발적으로 자신의 화면을 클로즈업 할 수 있습니다. </li>
+        <li>스스로 한 클로즈업은 한번 더 클릭하여 취소할 수 있습니다.</li>
+        <li>투표에서 과반수가 동의할 시, 클로즈업 이 발생합니다. 이 경우는 방장만이 취소할 수 있습니다.</li>
       </td>
     </tr>
     <tr>
@@ -216,8 +231,11 @@
         <img src="https://user-images.githubusercontent.com/55688122/144750398-64cb2765-3da2-479b-b217-524a10028129.gif" width=200/>
       </td>
       <td>
-        <li>건배 기능</li>
+        <b>건배 기능</b>
         <div>온라인 술자리의 어색함을 풀 수 있는 귀여운 애니메이션 기능!</div>
+        <br/>
+        <li></li>
+        <li></li>
       </td>
     </tr>
     <tr>
@@ -225,8 +243,11 @@
         <img src="https://user-images.githubusercontent.com/55688122/144749930-3eee0069-89a3-443b-ba22-7290abd7c28f.gif" width=200/>
       </td>
       <td>
-        <li>물음표 기능</li>
+        <b>물음표 기능</b>
         <div>의문을 마음껏 표출 할 수 있는 물음표 찍기 기능</div>
+        <br/>
+        <li>오른쪽 마우스 클릭을 통해 원하는 위치에 물음표를 찍을 수 있습니다.</li>
+        <li>물음표와 함께 소리도 함께 출력됩니다.</li>
       </td>
     </tr>
     <tr>
@@ -234,8 +255,11 @@
         <img src="https://user-images.githubusercontent.com/55688122/144750649-5d4da618-b8a4-4ea8-a6d9-2b8f12c7b99e.gif" width=200/>
       </td>
       <td>
-        <li>투표 기능</li>
+        <b>투표 기능</b>
         <div>강제 클로즈업을 이용해 유쾌하게 술자리를 즐길 수 있는 투표 기능</div>
+        <br/>
+        <li></li>
+        <li></li>
       </td>
     </tr>
     <tr>
@@ -243,8 +267,11 @@
         <img src="https://user-images.githubusercontent.com/55688122/144748720-fc46d921-ff72-4c80-9ec2-b489deaa48bf.PNG" width=200/>
       </td>
       <td>
-        <li>통계 기능</li>
+        <b>통계 기능</b>
         <div>얼마나 즐겼지? 통계 기능</div>
+        <br/>
+        <li></li>
+        <li></li>
       </td>
     </tr>
     <tr>
@@ -252,8 +279,11 @@
         <img src="https://user-images.githubusercontent.com/55688122/144748681-67c6f03b-c015-40e2-aa6c-266044412b93.gif" width=200/>
       </td>
       <td>
-        <li>랭킹 기능</li>
+        <b>랭킹 기능</b>
         <div>당신의 우월함을 맘껏 뽐낼 수 있는 랭킹 기능</div>
+        <br/>
+        <li></li>
+        <li></li>
       </td>
     </tr>
     <tr>
@@ -261,8 +291,14 @@
         <img src="https://user-images.githubusercontent.com/55688122/144748021-4f71bbba-87d5-452e-bd6f-1bc7c130bf6c.gif" width=200/>
       </td>
       <td>
-        <li>친구 기능</li>
+        <b>친구 기능</b>
         <div>여기서는 내가 인싸?! 서로의 정보를 확인할 수 있는 친구 기능</div>
+        <br/>
+        <li>화상 채팅방에서 참가자에게 <b>친구 신청</b>을 할 수 있습니다.</li>
+        <li>마이페이지 친구 탭에서 <b>친구 신청 목록</b>과 <b>친구 요청 목록</b>, <b>친구 리스트</b>를 확인할 수 있습니다.</li>
+        <li>친구 신청은 <b>취소</b>할 수 있으며, 받은 요청을 <b>수락</b>하거나 <b>거절</b>할 수 있습니다.</li>
+        <li>이미 맺어진 친구를 <b>삭제</b> 할 수 있습니다.</li>
+        <li>친구의 정보를 확인할 수 있습니다.</li>
       </td>
     </tr>
   </tbody>
