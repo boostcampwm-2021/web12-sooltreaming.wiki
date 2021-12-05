@@ -38,8 +38,6 @@
 술 게임, 술자ㄹㅣ를 호시타ㅁ탐 기회를 노려온 당신의 <b>DRAEM</b>....
 </div>
 
-<br/>
-
 <div align="center">
 <img src="https://user-images.githubusercontent.com/14370441/138673328-6b8c55cb-14d3-48f8-956c-c78ee9ad1499.png"/>
 <h3>will be coe...m(?) TRUE......</h3>
@@ -298,6 +296,17 @@
     </td>
     <td align="center">
       <a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Skills">⚙ Skills</a>
+    </td>
+  </tr>
+    <tr>
+    <td align="center" colspan=2>
+      <a href="https://colossal-playroom-b51.notion.site/API-v1-0-0-de75cfe3dc544122a6a8f87cb838b94f">🔑 API Specification</a>
+    </td>
+    <td align="center">
+      <a href="https://colossal-playroom-b51.notion.site/4c5d5214de164a478f6958ad82f15a96">💡 Ideas</a>
+    </td>
+    <td align="center" colspan=2>
+      <a href="https://colossal-playroom-b51.notion.site/a992184cb061487497dd82558007568a">📂 Directory Structure</a>
     </td>
   </tr>
 </tbody>
