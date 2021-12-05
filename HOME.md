@@ -38,8 +38,6 @@
 술 게임, 술자ㄹㅣ를 호시타ㅁ탐 기회를 노려온 당신의 <b>DRAEM</b>....
 </div>
 
-<br/>
-
 <div align="center">
 <img src="https://user-images.githubusercontent.com/14370441/138673328-6b8c55cb-14d3-48f8-956c-c78ee9ad1499.png"/>
 <h3>will be coe...m(?) TRUE......</h3>
@@ -152,14 +150,14 @@
   <tbody>
   <tr>
     <td>
-    <a href="https://www.youtube.com/watch?v=PennB8hPE0M">
-    <img src="https://user-images.githubusercontent.com/55688122/144752893-6be27be7-aa4e-4757-9755-6514748cee04.png" width=400/>
-    </a>
+      <a href="https://www.youtube.com/watch?v=PennB8hPE0M">
+        <img src="https://user-images.githubusercontent.com/55688122/144752891-a069ea88-a8ee-4621-9a48-ba24a2feedae.png" width=400/>
+      </a>
     </td>
     <td>
-    <a href="https://youtu.be/VhBo6ukazes">
-    <img src="https://user-images.githubusercontent.com/55688122/144752891-a069ea88-a8ee-4621-9a48-ba24a2feedae.png" width=400/>
-    </a>
+      <a href="https://youtu.be/VhBo6ukazes">
+        <img src="https://user-images.githubusercontent.com/55688122/144752893-6be27be7-aa4e-4757-9755-6514748cee04.png" width=400/>
+      </a>
     </td>
   </tr>
   </tbody>
@@ -277,21 +275,28 @@
 <table align="center">
 <thead>
   <tr>
-    <th align="center">
-      <a href="https://www.figma.com/file/A8f3IsRebQP2AAgRWnJ0cb/sooltreaming?node-id=0%3A1">🎨 WireFrame</a>
-    </th>
-    <th align="center">
-      <a href="https://colossal-playroom-b51.notion.site/v1-0-4-ebba1117a39945748a4084beb3ed2981">📕 Ground Rule</a>
-    </th>
-    <th align="center">
-      <a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/ERD">💾 ERD</a>
-    </th>
-    <th align="center">
-      <a href="https://docs.google.com/spreadsheets/d/187m_SCZjYQgVE-gV7ivEf6IChkJHlWkGVoMuhjdLxpw/edit?usp=sharing">🧶 Backlog</a>
-    </th>
-    <th align="center">
-      <a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Skills">⚙ Skills</a>
+    <th>
+      <a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki">:house: Github Wiki Home</a>
     </th>
   </tr>
 </thead>
+<tbody>
+  <tr>
+    <td align="center">
+      <a href="https://www.figma.com/file/A8f3IsRebQP2AAgRWnJ0cb/sooltreaming?node-id=0%3A1">🎨 WireFrame</a>
+    </td>
+    <td align="center">
+      <a href="https://colossal-playroom-b51.notion.site/v1-0-4-ebba1117a39945748a4084beb3ed2981">📕 Ground Rule</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/ERD">💾 ERD</a>
+    </td>
+    <td align="center">
+      <a href="https://docs.google.com/spreadsheets/d/187m_SCZjYQgVE-gV7ivEf6IChkJHlWkGVoMuhjdLxpw/edit?usp=sharing">🧶 Backlog</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki/Skills">⚙ Skills</a>
+    </td>
+  </tr>
+</tbody>
 <table>
