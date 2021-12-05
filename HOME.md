@@ -275,7 +275,7 @@
 <table align="center">
 <thead>
   <tr>
-    <th>
+    <th colspan=5>
       <a href="https://github.com/boostcampwm-2021/web12-sooltreaming/wiki">:house: Github Wiki Home</a>
     </th>
   </tr>
